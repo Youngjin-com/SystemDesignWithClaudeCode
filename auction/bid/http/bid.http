@@ -1,0 +1,29 @@
+### sign in
+POST http://localhost:8090/signin?email=kdson@nextree.io&password=437633
+Content-Type: application/x-www-form-urlencoded
+
+> {%
+    client.global.set("JSESSIONID", response.headers.valueOf("Set-Cookie").split(";")[0].split("=")[1]);
+%}
+
+
+### bid to item
+POST http://localhost:8081/qF1Tb8JM/bids
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ7XCJpZFwiOlwidFRmMWttWGJcIixcImVtYWlsXCI6XCJrZHNvbkBuZXh0cmVlLmlvXCIsXCJuYW1lXCI6XCJzb24sIGt5b3VuZ2R1a1wifSIsImlhdCI6MTc2Njk3MzQ3MywiZXhwIjoxNzY2OTgwNjczfQ._kEkJM8anbu3jEH5Sf30PlC2ltg_ZgkvGjqkleyCP2Q
+Content-Type: application/json
+Accept-Language: en-US
+command: BidToItem
+
+{
+  "bidPrice": 570000
+}
+
+### cancel bid
+PATCH http://localhost:8081/qF1Tb8JM/bids/5dadb813-a27d-47b8-b56e-d8aafa8e6195
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ7XCJpZFwiOlwidFRmMWttWGJcIixcIm5hbWVcIjpcInNvbiwga3lvdW5nZHVrXCJ9IiwiaWF0IjoxNzYwNzU1Mzc2LCJleHAiOjE3NjA3NjI1NzZ9.a-4z97L8PIUZ9zbSFk9diVj6hyIX3rHtgsOQMa7o5Do
+Content-Type: application/json
+command: CancelBid
+
+{
+  "bidId": "d65fe69e-f128-4bca-9897-e499d00bcb20"
+}

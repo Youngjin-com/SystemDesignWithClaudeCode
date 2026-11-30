@@ -1,0 +1,9 @@
+### create preliminary
+POST http://localhost:8090
+Content-Type: application/json
+command: CreatePreliminary
+
+{
+  "email": "kdson@nextree.io",
+  "name": "son, kyoungduk"
+}

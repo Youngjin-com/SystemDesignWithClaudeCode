@@ -1,0 +1,6 @@
+# test
+GRPC localhost:9090/Bid/bidToItem
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ7XCJpZFwiOlwidFRmMWttWGJcIixcImVtYWlsXCI6XCJrZHNvbkBuZXh0cmVlLmlvXCIsXCJuYW1lXCI6XCJzb24sIGt5b3VuZ2R1a1wifSIsImlhdCI6MTc2Njk3MzQ3MywiZXhwIjoxNzY2OTgwNjczfQ._kEkJM8anbu3jEH5Sf30PlC2ltg_ZgkvGjqkleyCP2Q
+Content-Type: application/json
+
+{"itemId": "qF1Tb8JM", "price": 100000}

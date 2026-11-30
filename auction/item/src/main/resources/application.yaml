@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: auction-item
+  datasource:
+    url: jdbc:mariadb://localhost:3306/auction_item?serverTimezone=UTC&characterEncoding=UTF-8&rewriteBatchedStatements=true
+    driverClassName: org.mariadb.jdbc.Driver
+    username: auction_item
+    password: item1234
+  jpa:
+    hibernate:
+      ddl-auto: update
+  kafka:
+    producer:
+      bootstrap-servers: kafka.space.io:9092
+    consumer:
+      bootstrap-servers: kafka.space.io:9092
+      topics: auction-bid

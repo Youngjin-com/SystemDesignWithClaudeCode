@@ -1,0 +1,13 @@
+### sign in
+POST http://localhost:8090/signin
+Content-Type: application/x-www-form-urlencoded
+
+email=kdson@nextree.io&password=466991
+
+### refresh
+POST http://localhost:8090/refresh
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ7XCJpZFwiOlwidFRmMWttWGJcIixcIm5hbWVcIjpcInNvbiwga3lvdW5nZHVrXCJ9IiwiaWF0IjoxNzYwNzU1Mzc2LCJleHAiOjE3NjA5NzEzNzZ9.wwIyuNxHQ8_jGZyoFE5es_dpiHEwR11LFZMez7TzWgw
+
+### sign out
+POST http://localhost:8090/signout
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ7XCJpZFwiOlwiNU5nczg3MENcIixcImVtYWlsXCI6XCJrZHNvbkBuZXh0cmVlLmlvXCIsXCJuYW1lXCI6XCJzb24sIGt5b3VuZ2R1a1wifSIsImlhdCI6MTc3MTY0MDQ5MCwiZXhwIjoxNzcxNjQ3NjkwfQ.6qXFxgrhCF4IX1JSd9yOgK5XyuHgqP9ccN1CjVY6SQ4

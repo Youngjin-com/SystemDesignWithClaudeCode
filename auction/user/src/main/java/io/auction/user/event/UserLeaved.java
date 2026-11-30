@@ -1,0 +1,23 @@
+package io.auction.user.event;
+
+import io.auction.message.AbstractedEvent;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+public class UserLeaved extends AbstractedEvent {
+  //
+  private String userId;
+
+  @Override
+  public String identifier() {
+    //
+    return this.userId;
+  }
+
+}

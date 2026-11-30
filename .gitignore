@@ -1,0 +1,15 @@
+# macOS
+__MACOSX/
+.DS_Store
+
+# 백업 파일
+*.bak
+*.bk
+
+# 빌드 결과물과 IDE 설정
+target/
+build/
+out/
+.gradle/
+.idea/
+*.iml

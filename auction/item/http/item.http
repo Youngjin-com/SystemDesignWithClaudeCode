@@ -1,0 +1,51 @@
+### create item
+POST http://localhost:8080
+Content-Type: application/json
+command: CreateItem
+
+{
+    "name": "Macbook pro 16' 2022",
+    "identity": {
+      "id": "kdson",
+      "name": "kyoungduk"
+    }
+}
+
+### query seller's items
+GET http://localhost:8080
+Content-Type: application/json
+query: QuerySellerItems
+
+### query item
+GET http://localhost:8080/qF1Tb8JM
+Content-Type: application/json
+query: QueryItem
+
+### change policy
+PUT http://localhost:8080/qF1Tb8JM/policy
+Content-Type: application/json
+command: ChangePolicy
+
+{
+  "minimumPrice": 1500000,
+  "increment": 50000,
+  "buyNowPrice": 2100000,
+  "period": {
+    "from": 1762593358000,
+    "to": 1765185358000
+  }
+}
+
+### consign
+PUT http://localhost:8080/qF1Tb8JM
+Content-Type: application/json
+command: Consign
+
+{}
+
+### withdraw
+PUT http://localhost:8080/TLD2I7rq
+Content-Type: application/json
+command: Withdraw
+
+{}

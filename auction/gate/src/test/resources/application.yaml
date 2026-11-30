@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: auction-gate
+  datasource:
+    url: jdbc:h2:mem:gate;MODE=MySQL
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  kafka:
+    producer:
+      bootstrap-servers: kafka.space.io:9092
+    consumer:
+      bootstrap-servers: kafka.space.io:9092
+      topics: auction-gate
+  messages:
+    basename: i18n/messages
+    encoding: UTF-8
+
+server:
+  port: 8082

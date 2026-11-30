@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: auction-user
+  datasource:
+    url: jdbc:mariadb://localhost:3306/auction_user?serverTimezone=UTC&characterEncoding=UTF-8&rewriteBatchedStatements=true
+    driverClassName: org.mariadb.jdbc.Driver
+    username: auction_user
+    password: user1234
+  jpa:
+    hibernate:
+      ddl-auto: update
+  kafka:
+    producer:
+      bootstrap-servers: kafka.space.io:9092
+    consumer:
+      bootstrap-servers: kafka.space.io:9092
+      topics: auction-gate
+  messages:
+    basename: i18n/messages
+    encoding: UTF-8
+
+server:
+  port: 8082

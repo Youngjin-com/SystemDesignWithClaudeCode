@@ -1,0 +1,37 @@
+### create item
+POST http://localhost:8080/item
+Content-Type: application/json
+command: CreateItem
+
+{
+  "name": "Lots",
+  "description": "Lot's description"
+}
+
+### query item
+GET http://localhost:8080/item/0QBR6VQT80AKV
+query: QueryItem
+
+### change policy
+PATCH http://localhost:8080/item/0QBR6VQT80AKV
+Content-Type: application/json
+command: ChangePolicy
+
+{
+  "period": {
+    "from": "2026-05-24T10:30:00",
+    "to": "2026-05-25T10:40:00"
+  },
+  "openingPrice": 1000,
+  "increment": 1000
+}
+
+### consign
+PATCH http://localhost:8080/item/0QBR6VQT80AKV
+Content-Type: application/json
+command: Consign
+
+### withdraw
+PATCH http://localhost:8080/item/0QBR6VQT80AKV
+Content-Type: application/json
+command: Withdraw

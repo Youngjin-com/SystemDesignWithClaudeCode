@@ -1,0 +1,19 @@
+### create preliminary
+POST http://localhost:8090
+Content-Type: application/json
+command: CreatePreliminary
+
+{
+  "email": "kdson@nextree.io",
+  "name": "son, kyoungduk"
+}
+
+### verify preliminary
+PATCH http://localhost:8090
+Content-Type: application/json
+command: VerifyPreliminary
+
+{
+  "email": "kdson@nextree.io",
+  "secret": "988272"
+}

@@ -50,12 +50,6 @@
 
 ---
 
-## 💬 궁금한 점이 있다면
-
-실습하시다 막히거나 궁금한 점이 생기시면 [Issues 탭](https://github.com/Youngjin-com/SystemDesignWithClaudeCode/issues)에 편하게 남겨 주세요.
-
----
-
 ## 📝 오탈자를 발견하셨다면
 
 발견하신 오탈자와 수정 사항은 아래에 정리해 두었습니다.
